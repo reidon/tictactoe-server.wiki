@@ -8,19 +8,19 @@ UML Class Diagram
 
 ![](https://i.imgur.com/xidhOLr.png)
 
-Figure 1
+_Figure 1_
 
 UML Sequence Diagram
 
 ![](https://i.imgur.com/ut13HhN.png)
 
-Figure 2
+_Figure 2_
 
 The github contribution count did not update, apparently because we needed to update a file called ‘Browse.VC.db’ every time we pushed, but every time we did that, it messed everything up for us so we couldn’t pull each other’s commits. Therefore we ticked it off in the github desktop version (figure 3) and it apparently didn’t update who did what whenever we pushed.
 
 ![](https://i.imgur.com/1sK26vt.png)
 
-Figure 3
+_Figure 3_
 
 
 
@@ -30,11 +30,11 @@ It seems like it records commits as seen on Github/commits (figure 5) but nothin
 
 ![](https://i.imgur.com/4EX0xdp.png)
 
-Figure 4
+_Figure 4_
 
 ![](https://i.imgur.com/er7HQIv.png)
 
-Figure 5
+_Figure 5_
 
 For the server the same problem with the commits was also present.
 
